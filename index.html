@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student-Teacher Appointment</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Firebase compat SDKs (IMPORTANT) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+  <h2>Student-Teacher Appointment Booking</h2>
+
+  <div class="card">
+    <input type="text" id="student" placeholder="Student Name">
+    <input type="text" id="teacher" placeholder="Teacher Name">
+    <input type="date" id="date">
+    <input type="time" id="time">
+
+    <button id="bookBtn">Book</button>
+  </div>
+
+  <h3>Appointments</h3>
+  <ul id="appointmentList"></ul>
+
+  <!-- JS MUST be last -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
